@@ -119,6 +119,11 @@ export default {
     viewCode: "Ver código",
     note: "Mantengo estos proyectos en refactorización y optimización constantes, aplicando nuevos estándares conforme los aprendo. Este portafolio está construido con tecnologías nativas (HTML, CSS y JavaScript) como muestra de mis fundamentos técnicos.",
     items: {
+      sosuco: {
+        title: "SOSUCO",
+        alt: "Página de inicio del marketplace SOSUCO",
+        description: "Marketplace donde empresas asociadas publican sus catálogos y los visitantes buscan, comparan y cotizan. Incluye un buscador de productos, un carrito que se convierte en cotización formal enviada por correo, un panel para que cada socio gestione sus productos y un panel de administración con estadísticas y exportación a Excel y PDF.",
+      },
       canis: {
         title: "Canis Gourmet",
         alt: "Catálogo de productos del sitio Canis Gourmet",

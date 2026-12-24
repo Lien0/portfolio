@@ -49,8 +49,8 @@ const information = ({ information: info }) => `
   </div>
 `;
 
-const projectCard = ({ id, url, isRepo, width, height, tags }, text) => `
-  <article class="card project">
+const projectCard = ({ id, url, isRepo, isFeatured, width, height, tags }, text) => `
+  <article class="card project ${isFeatured ? "project--featured" : ""}">
     <img class="project__img" src="/assets/img/project-${id}.webp" alt="${text.items[id].alt}" width="${width}" height="${height}" loading="lazy" />
     <h2 class="card__title">${text.items[id].title}</h2>
     <ul class="project__tags">${tags.map((tag) => `<li>${tag}</li>`).join("")}</ul>

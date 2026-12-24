@@ -119,6 +119,11 @@ export default {
     viewCode: "View code",
     note: "I keep these projects under constant refactoring and optimization, applying new standards as I learn them. This portfolio is built with native technologies (HTML, CSS and JavaScript) to show my technical fundamentals.",
     items: {
+      sosuco: {
+        title: "SOSUCO",
+        alt: "Home page of the SOSUCO marketplace",
+        description: "Marketplace where member businesses publish their catalogs and visitors search, compare and request quotes. It includes a product search engine, a cart that becomes a formal quote sent by email, a panel for members to manage their products, and an administration panel with statistics and Excel and PDF exports.",
+      },
       canis: {
         title: "Canis Gourmet",
         alt: "Product catalog of the Canis Gourmet site",

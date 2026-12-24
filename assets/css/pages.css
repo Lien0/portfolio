@@ -167,6 +167,21 @@
   margin-top: auto;
 }
 
+/* The most recent project takes the full row */
+@media (min-width: 48rem) {
+  .project--featured {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    grid-template-rows: auto auto 1fr auto;
+    column-gap: var(--spacing-md);
+  }
+
+  .project--featured .project__img {
+    grid-row: 1 / -1;
+  }
+}
+
 .projects__note {
   margin-top: var(--spacing-md);
 }
