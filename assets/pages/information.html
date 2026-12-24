@@ -1,65 +1,37 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Información personal y profesional de Enrique Liera Chávez">
-    <meta name="autor" content="Enrique Liera Chávez">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Experience, skills, education and certifications of Enrique Liera Chávez" />
+    <meta name="author" content="Enrique Liera Chávez" />
+    <title>About me | Enrique Liera</title>
+    <link rel="icon" href="/assets/icons/favicon.ico" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet" />
-    <link rel="shortcut icon" sizes="16x16" href="/assets/icons/favicon.ico" />
-    <link rel="stylesheet" href="/assets/css/information.css" />
-    <script src="https://kit.fontawesome.com/ac2e663c9c.js" crossorigin="anonymous"></script>
-    <script type="module" src="/assets/js/information.js"></script>
-    <title>Información | Enrique Liera</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/assets/css/variables.css" />
+    <link rel="stylesheet" href="/assets/css/base.css" />
+    <link rel="stylesheet" href="/assets/css/pages.css" />
+    <script src="https://kit.fontawesome.com/ac2e663c9c.js" crossorigin="anonymous" defer></script>
+    <script type="module" src="/assets/js/main.js"></script>
+    <noscript>
+      <style>.loader { display: none; }</style>
+    </noscript>
   </head>
-  <body>
-    <div class="loader">
-        <i class="fa-solid fa-ghost loader__animation"></i>
+  <body data-page="information">
+    <div class="loader" aria-hidden="true">
+      <i class="fa-solid fa-ghost loader__icon"></i>
     </div>
 
-    <div class="layout">
-      <!-- Sidebar Navigation for Mobile -->
-      <aside class="slider">
-        <div class="slider__items">
-          <ul class="slider__list">
-            <li><a href="/assets/pages/information.html">Informacion</a></li>
-            <li><a href="/assets/pages/proyects.html">Proyectos</a></li>
-            <li><a href="/assets/pages/colaborations.html">Colaboraciones</a></li>
-          </ul>
-        </div>
-      </aside>
-
-      <!-- Top Navigation -->
-      <nav class="layout__nav">
-          <!-- Dynamic content from navigationManager -->
-      </nav>
-
-      <main class="layout__main">
-        <div class="content">
-          <section class="content__boxes">
-            <!-- Dynamic content from information.js -->
-          </section>
-
-          <section class="content__articles">
-            <!-- Dynamic content from information.js -->
-          </section>
-        </div>
-      </main>
-
-      <footer class="layout__footer">
-        <div class="footer__content">
-          <div class="footer__icons">
-            <a href="https://www.linkedin.com/in/enrique-liera-99a970222/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
-            <a href="https://github.com/Lien0" target="_blank"><i class="fa-brands fa-github"></i></a>
-          </div>
-          <div class="footer__email">
-            <a href="mailto:lic0231@gmail.com?subject=Contacto%20desde%20tu%20portafolio">lic0231@gmail.com</a>
-          </div>
-          <p class="footer__copy">Todos los derechos reservados para Enrique Liera Chavez &copy; 2026</p>
-        </div>
-      </footer>
-    </div>
+    <!-- Header, main content and footer are rendered by assets/js/main.js -->
+    <header class="header"></header>
+    <main class="main main--information" id="main">
+      <noscript>Please enable JavaScript to view this portfolio, or write to lic0231@gmail.com.</noscript>
+    </main>
+    <footer class="footer"></footer>
   </body>
 </html>

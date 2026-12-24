@@ -1,0 +1,3 @@
+# Old misspelled URLs keep working on Netlify
+/assets/pages/proyects.html       /assets/pages/projects.html        301
+/assets/pages/colaborations.html  /assets/pages/collaborations.html  301
